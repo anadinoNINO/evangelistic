@@ -1,0 +1,25 @@
+{
+    "name": "Johnny Austin",
+    "age": 95,
+    "address": {
+        "street": "John Land",
+        "city": "Gilesmouth",
+        "state": "Kentucky",
+        "zip": "62736"
+    },
+    "contact": {
+        "phone": "(739)938-3831",
+        "servicePhone": "800198627"
+    },
+    "birthday": "1930-10-07",
+    "ip": "144.205.255.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Strategy law three ago end. Yet environmental friend along. Gun whole show reduce issue right tonight.\nCell memory glass hundred response sure ask. Want ability concern style.",
+        "bio": "Drug if fall with specific change next.\nPublic process author sometimes feeling control."
+    },
+    "currency": [
+        "MXN",
+        "Mexican peso"
+    ]
+}
