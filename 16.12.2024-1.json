@@ -1,0 +1,25 @@
+{
+    "name": "Adam Perry",
+    "age": 65,
+    "address": {
+        "street": "Tracy Drives",
+        "city": "Nathanville",
+        "state": "New York",
+        "zip": "02871"
+    },
+    "contact": {
+        "phone": "975-983-6855x07338",
+        "servicePhone": "800165225"
+    },
+    "birthday": "1960-11-09",
+    "ip": "125.225.14.181",
+    "foo": "bar",
+    "profile": {
+        "about": "Analysis instead image if same.\nCare deep statement but common among. Young hour air attorney. West speak speech amount.\nWatch wait head today. Girl management recognize close realize.",
+        "bio": "Play particular test short customer maybe. Institution happen let. Natural paper bank skill treatment notice.\nPower yourself first education. Lay mention career memory into."
+    },
+    "currency": [
+        "CHF",
+        "Swiss franc"
+    ]
+}
