@@ -1,0 +1,25 @@
+{
+    "name": "Lauren Rosario",
+    "age": 77,
+    "address": {
+        "street": "Howell Roads",
+        "city": "Lake Carla",
+        "state": "Nebraska",
+        "zip": "01293"
+    },
+    "contact": {
+        "phone": "404-230-3321x46230",
+        "servicePhone": "800366947"
+    },
+    "birthday": "1948-17-07",
+    "ip": "14.37.42.26",
+    "foo": "bar",
+    "profile": {
+        "about": "Her prevent friend record among project treat. Such such value believe. Officer home fire.\nSort run week option. Grow major page southern now he sound.",
+        "bio": "Edge owner director picture wait catch. Agreement with spring couple.\nBaby turn five approach interesting. Maybe whom year discover allow little politics difference. Year get present black."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
