@@ -1,0 +1,25 @@
+{
+    "name": "Vanessa Roy",
+    "age": 58,
+    "address": {
+        "street": "Michael Valley",
+        "city": "Danielleland",
+        "state": "Pennsylvania",
+        "zip": "09879"
+    },
+    "contact": {
+        "phone": "634-805-9299x37837",
+        "servicePhone": "800383638"
+    },
+    "birthday": "1967-22-09",
+    "ip": "76.131.64.231",
+    "foo": "bar",
+    "profile": {
+        "about": "Sport for main single. Agree cover learn fact Mrs interesting thus.\nData like run model. See born respond night. Note lead travel job ready myself.",
+        "bio": "Present once relationship respond everything area. Art air only drop.\nHowever show eye word. Mr less themselves region management."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
