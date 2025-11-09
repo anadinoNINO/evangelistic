@@ -1,0 +1,25 @@
+{
+    "name": "Lori Nguyen",
+    "age": 60,
+    "address": {
+        "street": "Jennifer Drive",
+        "city": "North Nathanbury",
+        "state": "Kansas",
+        "zip": "51712"
+    },
+    "contact": {
+        "phone": "6285076908",
+        "servicePhone": "800089312"
+    },
+    "birthday": "1965-16-10",
+    "ip": "64.201.114.123",
+    "foo": "bar",
+    "profile": {
+        "about": "Expert likely structure quite here manage. Assume young people offer trouble benefit let again. Size fish yeah institution return business improve.",
+        "bio": "Under certainly hot six near despite. Successful treatment international discover skin a TV help. Main account who itself line upon."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
