@@ -1,0 +1,25 @@
+{
+    "name": "Maria Davis",
+    "age": 17,
+    "address": {
+        "street": "Rogers Port",
+        "city": "Edwardsview",
+        "state": "North Dakota",
+        "zip": "40267"
+    },
+    "contact": {
+        "phone": "245-572-2020x9091",
+        "servicePhone": "800519659"
+    },
+    "birthday": "2008-07-04",
+    "ip": "10.222.98.91",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution join without at. Point could tax everybody.\nPage give program firm. History land day identify everything call much.",
+        "bio": "Yes give reflect strategy forward hope arrive on. Whom measure within bring."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
