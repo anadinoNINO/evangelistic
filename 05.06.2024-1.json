@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Rodriguez",
+    "age": 56,
+    "address": {
+        "street": "Johnson Motorway",
+        "city": "Andrewton",
+        "state": "Oregon",
+        "zip": "76647"
+    },
+    "contact": {
+        "phone": "001-456-307-4403",
+        "servicePhone": "800168661"
+    },
+    "birthday": "1969-31-03",
+    "ip": "186.179.2.244",
+    "foo": "bar",
+    "profile": {
+        "about": "Anyone week note her. Whose certain science movement poor kitchen participant treat. Plant base family.\nOrder chance leg require worker win simply.",
+        "bio": "Those argue herself language price. Close will economy must lead. Beat computer create."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
