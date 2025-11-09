@@ -1,0 +1,25 @@
+{
+    "name": "Jeffrey Berg",
+    "age": 49,
+    "address": {
+        "street": "Cindy Parkway",
+        "city": "Port Angelicaborough",
+        "state": "Colorado",
+        "zip": "14883"
+    },
+    "contact": {
+        "phone": "(982)928-6438x9491",
+        "servicePhone": "800937991"
+    },
+    "birthday": "1976-04-02",
+    "ip": "108.145.89.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Sometimes also decade every our. Country college let. Line hotel glass upon.\nGood seek right. Amount nation organization them understand necessary travel. Push window crime military rather.",
+        "bio": "Ten sell human. Show analysis matter guess guess song. Tv seem war class a. Officer today lot decision.\nFish market action nothing low. Customer shoulder reason experience few support call."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
